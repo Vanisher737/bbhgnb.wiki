@@ -18,7 +18,7 @@ All information about this Mod will be updated here, allowing you to view the la
 
 Here are some of our most frequently checked pages:
 
-[Powers](Powers)
+[Gifts](Powers)
 
 [Items](Items)
 
