@@ -1,4 +1,4 @@
-Red Voidstorm: Orb-Type Quirk System
+**Red Voidstorm**
 
 Quirk Category: Emitter
 Core Mechanic: The user generates specialized elemental orbs, each with a unique effect. Orbs can be summoned, controlled, and strategically detonated depending on the scenario.
