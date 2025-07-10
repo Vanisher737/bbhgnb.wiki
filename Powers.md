@@ -24,3 +24,4 @@
 
 # **Low Tier**
 
+[SafetyTrigger](SafetyTrigger)
