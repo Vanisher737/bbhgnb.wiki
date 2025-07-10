@@ -1,4 +1,4 @@
-![]([VanisherStudioNewLogo](uploads/2ae8038a4719577933a829f11d148403/VanisherStudioNewLogo.png))
+
 
 
 
