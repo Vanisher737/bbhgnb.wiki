@@ -8,7 +8,7 @@
 
 [AncientSealing](AncientSealing)
 
-[Placeholder](Placeholder)
+[LegacyCore](LegacyCore)
 
 # **Elite Tier**
 
