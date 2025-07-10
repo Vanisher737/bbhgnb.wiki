@@ -10,7 +10,7 @@
 
 # **Elite Tier**
 
-[-Arcane-Nexus](🧙-Arcane-Nexus)
+[-Arcane-Nexus](ArcaneNexus#arcane-nexus)
 
 [-Storm-Herald](🌩️-Storm-Herald)
 
