@@ -20,6 +20,8 @@
 
 # **High Tier**
 
+[CryoLock](CryoLock)
+
 # **Mid Tier**
 
 [PhantomVeil](PhantomViel)
