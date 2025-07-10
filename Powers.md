@@ -6,6 +6,8 @@
 
 [RedVoidStorm](redvoidstorm)
 
+[AncientSealing](AncientSealing)
+
 # **Elite Tier**
 
 [🧙-Arcane-Nexus](home/🧙-Arcane-Nexus)
