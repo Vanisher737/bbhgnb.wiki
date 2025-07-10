@@ -35,3 +35,9 @@ Description: Release your full wrath in a violent eruption of hellfire.
 Mechanics: AoE burst that knocks back enemies and sets them ablaze. Damage increases if you’ve taken hits recently.
 
 Visual Cue: Ground cracks with molten fire, a fiery shockwave explodes outward.
+
+
+Obtainment Method:
+Find a demon in the nether to trade for a contract
+Summon the devil with a ritual/crafting recipe item
+Give the devil the contract
