@@ -20,6 +20,8 @@
 
 # **High Tier**
 
+[InfernalWarden](InfernalWarden)
+
 [CryoLock](CryoLock)
 
 # **Mid Tier**
