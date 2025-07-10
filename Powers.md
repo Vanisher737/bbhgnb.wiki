@@ -16,6 +16,8 @@
 
 [-Storm-Herald](🌩️-Storm-Herald)
 
+[Reforge](Reforge)
+
 # **High Tier**
 
 # **Mid Tier**
