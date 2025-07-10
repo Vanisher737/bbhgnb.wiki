@@ -22,6 +22,8 @@
 
 # **Mid Tier**
 
+[PhantomVeil](PhantomViel)
+
 # **Low Tier**
 
 [SafetyTrigger](SafetyTrigger)
