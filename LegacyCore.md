@@ -4,12 +4,12 @@
 🔹 Stockpiled Abilities
 These are the five active abilities stored within Legacy Core:
 
-1. Succession Spark
-Description: Allows you to pass the Legacy Core to another player.
+1. Veil Charge
+Description: Temporarily cloak your body in pure energy, granting damage resistance and a speed boost.
 
-Mechanics: You remove the power and give it to someone else
+Mechanics: Applies Resistance I and Speed I for 10 seconds.
 
-Visual Cue: tells you that the power is gone or smth
+Visual Cue: Crackling purple aura effect around your body.
 
 2. Overdrive Blow
 Description: A punch amplified by the energy you've stored. Deals knockback and bonus damage based on your stored energy level.
@@ -25,12 +25,12 @@ Mechanics: Propels player upward (or forward and up like a superjump).
 
 Visual Cue: You get propelled up with a sound
 
-4. Veil Charge
-Description: Temporarily cloak your body in pure energy, granting damage resistance and a speed boost.
+4. Succession Spark
+Description: Allows you to pass the Legacy Core to another player.
 
-Mechanics: Applies Resistance I and Speed I for 10 seconds.
+Mechanics: You remove the power and give it to someone else
 
-Visual Cue: Crackling purple aura effect around your body.
+Visual Cue: tells you that the power is gone or smth
 
 5. Omega Breaker
 Description: Unleash all stored energy in a single, devastating AoE attack.
