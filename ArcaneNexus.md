@@ -1,27 +1,68 @@
+🔹 Ability 1: Living Grimoire
+“Summon a sentient spellbook to store and manage your magic.”
 
+Summons a floating spellbook that holds up to 5 learned spells.
 
+Opens a custom GUI to:
 
-# Arcane Nexus
+View spell list
 
-Description:
-The user taps into the raw essence of arcane energy, manipulating magical forces to both devastate foes and empower allies with mystical precision.
+Set which one becomes your active spell (Ability 2)
 
-1. Mana Surge
-Type: Buff / Resource Boost
-Description: Floods the user’s magical reserves with arcane energy, instantly restoring 50% of their mana and increasing mana regeneration by 30% and also gives you a speed and strenght buff for 15 seconds.
+Spellbook visually reacts to danger, casting, and spell selection.
 
-2. Arcane Bolt
-Type: Single Target / Damage
-Description: Fires a concentrated bolt of arcane energy that pierces enemies, dealing high magic damage
+🔹 Ability 2: Active Spell
+“Cast one of five powerful spells chosen from your grimoire.”
 
-3. Spellbind
-Type: Crowd Control
-Description: Creates magical chains that bind an enemy, preventing movement and ability usage for 4 seconds.
+Available Spells:
 
-4. Nexus Shield
-Type: Defensive / Barrier
-Description: Generates a protective barrier around the user that absorbs damage for 12 seconds.
+Mana Surge – Boost Strength, Speed, and Melee damage.
 
-5. Arcane Cataclysm (Ultimate)
-Type: Area Damage / Debuff
-Description: Unleashes a massive explosion of arcane energy in a 30-meter radius, dealing heavy magic.
+Teleportation – Blink forward 10 blocks.
+
+Dampening Field – Suppresses powers and magic in your area.
+
+Arcane Copy – Steal and reuse a magic ability used against you.
+
+Inter-Dimensional Travel – Open portals to custom dimensions or arcane realms.
+
+🔹 Ability 3: Arcane Flurry
+“Unleash a barrage of magical blades.”
+
+Fires 5 glowing, fast-moving mana knives/slashes.
+
+Slight homing, moderate damage.
+
+Rapid cooldown, can be used mid-air or while flying.
+
+Visual: Teal-blue crescent blades that leave rune trails.
+
+🔹 Ability 4: Supreme Art – Awakening
+“Ascend into the form of the Supreme Mage.”
+
+Transforms you into a teal-robed, flame-wreathed mage for 15 seconds.
+
+Buffs:
+
+🗡️ +30% Attack Damage
+
+🦶 +25% Movement Speed
+
+🕊️ +50% Flight Speed
+
+🛡️ Resistance I
+
+Visual: Your body glows teal, surrounded by spinning magic circles and fire.
+
+Cooldown: Long (but you’re locked out of magic for 5s afterward to prevent spam).
+
+🔹 Passive: Arcane Flight
+“Use magic to defy gravity and soar through the air.”
+
+Grants natural levitation/flight when the grimoire is summoned.
+
+Controlled like Elytra-style or toggle flight (depending on balance).
+
+You glide with flowing glyph trails, teal-blue aura, and soft energy sparkles.
+
+While flying:
